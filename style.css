@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, Helvetica;
+    background-color: rgb(253, 241, 209);
+    min-height: 100vh;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    
+    
+    
+}
+h1 {
+    margin-top: 0px;
+    font-size: 48px;
+    color:aliceblue
+
+}
+
+#botao { background-color: white;
+        font-size: 15px;
+        padding: 5px ;
+        border: none;
+        cursor: pointer;
+        transition: 0.1s;
+
+}
+
+#botao:hover { 
+    background-color: rgb(155, 47, 47);
+    color: white;
+    transform: scale(1.1);
+}
+
+#campo { font-size: 15px;
+        padding: 5px ;
+        border: none;
+
+
+
+}
+
+.conteiner { 
+    background-color: rgb(219, 112, 93);
+    max-width: 500px;
+    margin: 200px auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 40px rgba(238, 123, 88, 0.877);
+  
+    
+
+
+
+}
+
+#lista li { 
+    background-color: rgb(253, 241, 209);
+    padding: 5px;
+    font-family: ARIAL;
+    border-radius: 12PX;
+    margin-bottom: 12px;
+    border-left: 6px solid rgb(208, 209, 121);
+    text-align: left;
+    display: flex;
+    align-items: center;
+
+
+
+
+}
+
+#lista {
+    list-style: none;
+    padding: 0;
+}
+
+#lista li button { 
+    margin-left: auto;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
